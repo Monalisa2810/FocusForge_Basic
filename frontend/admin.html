@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Admin Dashboard</title>
+    <canvas id="adminChart" width="400" height="200"></canvas>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>🧑‍💼 Admin Dashboard</h1>
+
+    <button onclick="toggleTheme()">🌗 Toggle Theme</button>
+    <input type="text" id="search" placeholder="Search user or task">
+    <button onclick="search()">Search</button>
+
+    <h2>👥 Users</h2>
+    <ul id="userList"></ul>
+
+    <h2>📋 Tasks</h2>
+    <ul id="taskList"></ul>
+
+    <h2>📊 Productivity</h2>
+    <ul id="statsList"></ul>
+
+    <script src="admin.js"></script>
+
+</body>
+
+</html>

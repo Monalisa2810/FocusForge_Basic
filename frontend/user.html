@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>FocusForge</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>🔥 FocusForge Dashboard</h1>
+
+
+    <button onclick="toggleTheme()">🌗 Toggle Theme</button>
+
+    <div class="card">
+        <h2>📊 Dashboard</h2>
+        <button onclick="getStats()">Get Stats</button>
+
+        <p>Total Tasks: <span id="total"></span></p>
+        <p>Completed: <span id="completed"></span></p>
+        <p>Distraction Minutes: <span id="distraction"></span></p>
+        <p>Total Focus Time: <span id="time"></span> sec</p>
+        <h3>🔥 Score: <span id="score"></span></h3>
+        <canvas id="userChart" width="300" height="200"></canvas>
+    </div>
+
+    <!-- Add Task -->
+    <div class="card">
+        <h2>Add Task</h2>
+        <input type="text" id="taskTitle" placeholder="Task">
+        <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <!-- Task List -->
+    <div class="card">
+        <h2>Tasks</h2>
+        <ul id="taskList"></ul>
+    </div>
+
+    <!-- Add Distraction -->
+    <div class="card">
+        <h2>Log Distraction</h2>
+        <input type="text" id="type" placeholder="Type (Instagram)">
+        <input type="number" id="minutes" placeholder="Minutes">
+        <button onclick="addDistraction()">Log</button>
+    </div>
+
+    <div class="card">
+        <h2>📋 Distraction History</h2>
+        <ul id="distractionList"></ul>
+    </div>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
